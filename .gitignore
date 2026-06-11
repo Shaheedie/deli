@@ -1,0 +1,8 @@
+node_modules
+.env
+.DS_Store
+backend/src/database/localexpress.sqlite
+backend/src/uploads/*
+!backend/src/uploads/.gitkeep
+dist
+.vscode

@@ -1,0 +1,13 @@
+{
+  "name": "localexpress-marketplace",
+  "version": "1.0.4",
+  "private": true,
+  "description": "A clean local town multi-vendor e-commerce marketplace starter project.",
+  "scripts": {
+    "install:all": "npm install --registry=https://registry.npmjs.org/ --prefix backend && npm install --registry=https://registry.npmjs.org/ --prefix frontend",
+    "dev": "node scripts/dev.mjs",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "clean": "node scripts/clean.mjs"
+  }
+}

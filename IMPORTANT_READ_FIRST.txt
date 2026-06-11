@@ -1,0 +1,18 @@
+IMPORTANT - USE THIS CLEAN V4 FOLDER ONLY
+
+Do not run commands inside old folders such as:
+localexpress-marketplace-fixed
+localexpress-marketplace-ready
+LOCAL_EXPRESS_FINAL_V3_DELETE_OLD
+
+Use this folder only.
+
+Best Windows option:
+Double-click RUN_PROJECT_WINDOWS.bat
+
+Manual option:
+npm config set registry https://registry.npmjs.org/
+npm run install:all
+npm run dev
+
+Open http://localhost:5173
